@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# AI Model Checkpoints
+*.pt
+*.pth
+*.safetensors
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
